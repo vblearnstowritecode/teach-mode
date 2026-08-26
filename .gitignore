@@ -1,0 +1,8 @@
+# Dependencies installed by pi (auto-generated, never commit these)
+node_modules/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+.env

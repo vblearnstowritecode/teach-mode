@@ -1,0 +1,14 @@
+{
+  "name": "teach-mode",
+  "version": "1.0.0",
+  "description": "A pi extension that turns pi into an encouraging, patient teacher (~/teach on).",
+  "type": "module",
+  "keywords": ["pi-package", "teach", "education", "tutoring"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
