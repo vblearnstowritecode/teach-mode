@@ -31,13 +31,13 @@ No environment variables or build step are required (`pi` loads TypeScript exten
 
 Inside a `pi` session:
 ```text
-/teach on     # enables TEACH MODE ("🟢 TEACH MODE enabled")
-/teach off    # disables TEACH MODE ("⚪ TEACH MODE disabled")
-/teach        # toggles TEACH MODE
+/teach on # enables TEACH MODE ("TEACH MODE enabled")
+/teach off # disables TEACH MODE ("TEACH MODE disabled")
+/teach # toggles TEACH MODE
 ```
 
 Verification check:
-1. Run `/teach on` and confirm the UI notification shows `🟢 TEACH MODE enabled`.
+1. Run `/teach on` and confirm the UI notification shows `TEACH MODE enabled`.
 2. Send a technical prompt and confirm pi replies with one short idea at a time and pauses before moving on.
 3. Run `/teach off` and confirm normal responses resume.
 

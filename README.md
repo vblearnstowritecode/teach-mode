@@ -7,9 +7,9 @@ A [pi](https://pi.dev) extension that turns pi into a patient, one-step-at-a-tim
 Instead of dumping walls of code or jargon, pi pauses after each concept and lets you drive the pace.
 
 ```text
-/teach on   → appends the patient-teacher persona before every turn
-/teach off  → restores normal pi behavior
-/teach      → toggles teach mode on/off
+/teach on → appends the patient-teacher persona before every turn
+/teach off → restores normal pi behavior
+/teach → toggles teach mode on/off
 ```
 
 **Five teaching rules it enforces:**
@@ -23,4 +23,4 @@ Instead of dumping walls of code or jargon, pi pauses after each concept and let
 
 Want exact installation commands, hook architecture, and file structure?
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
