@@ -1,47 +1,26 @@
 # Teach Mode
 
-A [pi](https://pi.dev) extension that turns pi into an encouraging, patient teacher.
+## For Humans
 
-Type `/teach on` and pi stops dumping information and starts teaching — one idea at a time, at your pace, with no unexplained jargon.
+A [pi](https://pi.dev) extension that turns pi into a patient, one-step-at-a-time teacher with a single `/teach on` command.
 
-## What it does
-
-When TEACH MODE is on, pi follows a teaching persona:
-
-- **One idea at a time** — short explanations, pauses for you to react
-- **No unexplained jargon** — every term defined in plain language first
-- **You set the pace** — only moves on when you say "next", "go on", etc.
-- **You do the work** — gives hints and starting points, not full solutions
-- **Adapts to you** — goes deeper if you're experienced, from first principles if you're new
-
-## Installation
-
-Install directly from GitHub:
-
-```bash
-pi install git:github.com/vblearnstowritecode/teach-mode
-```
-
-Or try it in a single session without installing:
-
-```bash
-pi -e git:github.com/vblearnstowritecode/teach-mode
-```
-
-## Usage
+Instead of dumping walls of code or jargon, pi pauses after each concept and lets you drive the pace.
 
 ```text
-/teach on     Enable TEACH MODE
-/teach off    Disable TEACH MODE
-/teach        Toggle TEACH MODE
+/teach on   → appends the patient-teacher persona before every turn
+/teach off  → restores normal pi behavior
+/teach      → toggles teach mode on/off
 ```
 
-When enabled, TEACH MODE instructions are appended to the system prompt before every turn, so they apply until you turn it off.
+**Five teaching rules it enforces:**
+- **One idea at a time:** Bite-sized explanations that pause for your reaction.
+- **No unexplained jargon:** Defines every technical term in plain English first.
+- **You set the pace:** Moves on only when you say "next" or "go on".
+- **You do the work:** Defaults to hints and starting points instead of full solutions.
+- **Adapts to you:** Calibrates depth to your background using hand-worked examples, ASCII diagrams, and interactive HTML demos.
 
-## How it works
+## For Agents
 
-The extension registers a `/teach` command that toggles a flag. When the flag is on, a `before_agent_start` handler appends the TEACH MODE persona text to pi's system prompt for that turn.
+Want exact installation commands, hook architecture, and file structure?
 
-## Contributing
-
-Found a bug or have an idea? Open an [issue](https://github.com/vblearnstowritecode/teach-mode/issues) or send a pull request.
+👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
